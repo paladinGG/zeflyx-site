@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Delete Account | ZeFly</title>
+  <meta name="description" content="Delete your ZeFly account in the app or submit a public deletion request.">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/assets/styles.css">
+</head>
+<body>
+  <div class="site-shell">
+    <header class="topbar">
+      <div class="topbar-inner">
+        <a class="brand" href="/">
+          <div class="brand-badge">Z</div>
+          <div class="brand-stack">
+            <span>ZeFly</span>
+            <small>Fast. Secure. Simple.</small>
+          </div>
+        </a>
+        <nav class="nav">
+          <a href="/">Overview</a>
+          <a href="/privacy/">Privacy</a>
+          <a href="/terms/">Terms</a>
+          <a href="/support/">Support</a>
+          <a class="active" href="/delete-account/">Delete Account</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="page-section">
+      <div class="page-header">
+        <span class="eyebrow" style="background: rgba(220,38,38,0.12); color: var(--danger);">Account deletion</span>
+        <h1>Delete your ZeFly account</h1>
+        <p class="lede">If you still have access to the Android app, use the in-app delete flow first. This page exists for cases where the app is unavailable.</p>
+      </div>
+
+      <div class="page-body">
+        <article class="document-card">
+          <section>
+            <h2>Fastest path: delete in the app</h2>
+            <p>Open ZeFly, go to <strong>Settings &gt; Delete account</strong> or <strong>Profile &gt; Delete Account</strong>, and confirm the removal. The app will sign you out and clear all local session data.</p>
+          </section>
+          <section>
+            <h2>What gets deleted</h2>
+            <p>Deleting your account removes your ZeFly user profile, session data, and connection history tied to that account.</p>
+          </section>
+          <section>
+            <h2>Submit a website deletion request</h2>
+            <p>If you cannot access the app, submit the form below with the account or email address tied to your ZeFly account. If you are unsure, contact <a href="mailto:support@zeflyx.com">support@zeflyx.com</a> with as much context as possible.</p>
+          </section>
+        </article>
+
+        <aside class="aside-card">
+          <h3>Deletion request form</h3>
+          <form class="form-grid" data-delete-form>
+            <div>
+              <label class="field-label" for="email">Email or account name</label>
+              <input class="input" id="email" name="email" type="text" placeholder="your-account or name@example.com" required>
+            </div>
+            <div>
+              <label class="field-label" for="reason">Reason (optional)</label>
+              <input class="input" id="reason" name="reason" type="text" placeholder="Account removal request">
+            </div>
+            <div>
+              <label class="field-label" for="details">Details (optional)</label>
+              <textarea class="textarea" id="details" name="details" placeholder="Share anything that will help the ZeFly team identify your account."></textarea>
+            </div>
+            <p class="form-note">This form submits a deletion request to the ZeFly team. If you can still open the app, in-app deletion is faster.</p>
+            <button class="button button-primary" type="submit">Submit deletion request</button>
+          </form>
+          <div class="status-box" data-form-status style="margin-top: 16px;">
+            ZeFly will confirm the request using the contact information you provide.
+          </div>
+        </aside>
+      </div>
+    </main>
+
+    <footer class="footer">
+      <div class="footer-inner">
+        <div>Copyright <span data-year></span> ZeFly Team. Support: <a href="mailto:support@zeflyx.com">support@zeflyx.com</a></div>
+        <div class="footer-links">
+          <a href="/">Overview</a>
+          <a href="/privacy/">Privacy</a>
+          <a href="/terms/">Terms</a>
+          <a href="/support/">Support</a>
+        </div>
+      </div>
+    </footer>
+  </div>
+  <script defer src="/assets/app.js"></script>
+</body>
+</html>
